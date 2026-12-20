@@ -1,0 +1,47 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0f1a;color:#fff;font-family:system-ui,Roboto,"Segoe UI",sans-serif;overscroll-behavior:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hide{display:none!important}
+#fx{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(255,255,255,.28) 100%)}
+#hud{position:fixed;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#hud button{pointer-events:auto;font:inherit;color:#fff;border:2px solid rgba(255,255,255,.5);background:rgba(10,15,30,.55);border-radius:14px}
+.tl{position:absolute;left:12px;top:10px;text-shadow:0 2px 6px #000}
+#pos{font-size:44px;font-weight:900;color:#ffb300;line-height:1}
+#lap,#time{font-size:16px;font-weight:700}
+#map{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:84px;height:84px;background:rgba(0,0,0,.35);border-radius:10px}
+.tr{position:absolute;right:12px;top:10px;display:flex;gap:8px}
+.tr button{width:46px;height:40px;font-size:13px;font-weight:800}
+#gauge{position:absolute;left:12px;bottom:12px;width:150px;padding:8px 10px;background:rgba(10,15,30,.55);border-radius:14px;text-align:center}
+#spd{font-size:46px;font-weight:900;line-height:1}
+small{opacity:.75;font-size:11px;letter-spacing:1px}
+.bar{height:8px;background:#222;border-radius:5px;overflow:hidden;margin:5px 0}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2ee6a6,#ffd400 70%,#ff2a2a)}
+.bar.acc i{background:#35b8f0}
+#steerBtns{position:absolute;left:180px;bottom:14px;display:flex;gap:10px}
+#steerBtns button{width:76px;height:76px;font-size:30px}
+#pedals{position:absolute;right:14px;bottom:14px;display:flex;gap:14px;align-items:flex-end}
+#pedals button{font-weight:900;letter-spacing:1px}
+#bGas{width:130px;height:130px;border-radius:50%!important;background:rgba(0,170,90,.6)!important;font-size:20px}
+#bBrake{width:96px;height:96px;border-radius:50%!important;background:rgba(220,30,30,.6)!important;font-size:15px}
+#hud button:active{filter:brightness(1.6);transform:scale(.96)}
+#count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30vmin;font-weight:900;color:#ffb300;text-shadow:0 0 30px #000}
+.screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(5,8,18,.55),rgba(5,8,18,.88))}
+.panel{width:min(94vw,440px);max-height:96vh;overflow-y:auto;touch-action:pan-y;padding:16px;text-align:center;display:flex;flex-direction:column;gap:10px}
+.panel *{touch-action:manipulation}
+h1{margin:0 0 6px;font-size:34px;line-height:1.05;font-style:italic;font-weight:900}
+h1 span{color:#ffb300}
+h2{margin:0;font-size:26px}
+p{margin:0;text-align:left;font-size:14px;line-height:1.4;opacity:.92}
+.btn{font:inherit;font-weight:700;font-size:17px;color:#fff;padding:13px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background:rgba(25,35,65,.8)}
+.btn.big{background:linear-gradient(90deg,#ff8c00,#ff3d00);border:0;font-size:22px;font-weight:900;padding:16px}
+.btn:active{filter:brightness(1.4)}
+.btn.sel{border-color:#ffb300;box-shadow:0 0 12px #ffb300}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;text-align:left}
+select,input[type=range]{max-width:190px;font:inherit;padding:6px;border-radius:8px;background:#1b2440;color:#fff;border:1px solid #556}
+input[type=checkbox]{width:24px;height:24px}
+#rank,#recList,#endInfo{text-align:left;font-size:15px}
+.row{display:flex;justify-content:space-between;padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.15)}
+.row.me{background:rgba(255,179,0,.2);border-radius:6px}
+#toast{position:fixed;left:50%;bottom:20%;transform:translateX(-50%);background:rgba(0,0,0,.8);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}
+@media (orientation:portrait){#steerBtns{left:12px;bottom:150px}#gauge{width:130px}#bGas{width:110px;height:110px}#bBrake{width:80px;height:80px}}
